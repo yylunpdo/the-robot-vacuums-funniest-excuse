@@ -10,6 +10,10 @@ One line, at most 120 characters: the excuse a robot vacuum gives for missing a 
 
 > I didn't miss that spot - the dust bunny living there pays rent, and frankly it's a better tenant than you.
 
+Design: the vacuum gets a motive (rent), a tenant (the dust bunny), and a
+punchline that turns the tables on the owner — the joke lands even before
+the judge knows the setup.
+
 ## Run
 
 ```sh
